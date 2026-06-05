@@ -1,0 +1,7 @@
+# dependencies
+/venv
+/__pycache__
+/user_data
+
+# env files (can opt-in for committing if needed)
+.env*
